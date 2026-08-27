@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "source": "D:\\bot_ozon\\prices.db + D:\\Hermes_Projects\\Bots\\DealBot63\\bot_ozon\\prices.db",
+    "bot": "DealBot63",
+    "exportedAt": "27.08.2026 20:24 MSK",
+    "count": 3
+  },
+  "products": [
+    {
+      "id": 13,
+      "sku": "",
+      "title": "Слив-перелив WIRQUIN для ванной 30718060 с сифоном проточного типа и гибким соединением L800 мм",
+      "url": "https://www.ozon.ru/product/sliv-pereliv-wirquin-dlya-vannoy-30718060-s-sifonom-protochnogo-tipa-i-gibkim-soedineniem-l800-mm-230659694/",
+      "price": 589.0,
+      "prevPrice": 643.0,
+      "target": 482.25,
+      "alertType": "percent",
+      "alertValue": 25.0,
+      "notified": false,
+      "checkedAt": "11.07 17:01"
+    },
+    {
+      "id": 14,
+      "sku": "",
+      "title": "Коляска прогулочная детская Jovola Selena SL G1, всесезонная, большие резиновые колеса, амортизация, зелено-серый",
+      "url": "https://www.ozon.ru/product/kolyaska-progulochnaya-detskaya-jovola-selena-sl-g1-vsesezonnaya-bolshie-rezinovye-4559986400/",
+      "price": 10449.0,
+      "prevPrice": 11200.0,
+      "target": 8400.0,
+      "alertType": "percent",
+      "alertValue": 25.0,
+      "notified": false,
+      "checkedAt": "11.07 17:01"
+    },
+    {
+      "id": 16,
+      "sku": "",
+      "title": "SNOW LEOPARD Морозильная камера 199л, 2 корзины, 2в1 Ларь/Холодильник SL-3003, класс А+, 3 режима до-32', работа в неотапливаемых помещениях, цвет белый",
+      "url": "https://www.ozon.ru/product/snow-leopard-morozilnaya-kamera-199l-2-korziny-2v1-lar-holodilnik-sl-3003-klass-a-3-rezhima-do-32-2575637975/",
+      "price": 18238.0,
+      "prevPrice": 17612.0,
+      "target": 13209.0,
+      "alertType": "percent",
+      "alertValue": 25.0,
+      "notified": false,
+      "checkedAt": "11.07 17:02"
+    }
+  ]
+}
